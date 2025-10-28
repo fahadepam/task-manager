@@ -1,0 +1,53 @@
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.task-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-form__label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.task-form__select {
+  border: 1px solid #ccc;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 400;
+  outline: none;
+  background-color: white;
+  color: #333;
+  cursor: pointer;
+}
+
+.task-form__select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.task-form__select:hover {
+  border-color: #007bff;
+}
+
+.task-form__actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.task-form__cancel {
+  background-color: red;
+}
+
+.task-form__cancel:hover:not(:disabled) {
+  background-color: #5a6268;
+}

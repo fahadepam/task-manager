@@ -1,0 +1,51 @@
+.task-filters {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+    justify-content: center;
+  margin: 16px 0;
+}
+
+.task-filters__search {
+  flex: 1;
+  max-width: 450px;
+}
+
+.task-filters__status {
+  min-width: 140px;
+}
+
+.task-filters__select {
+  border: 1px solid #ccc;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 400;
+  outline: none;
+  background-color: white;
+  color: #333;
+  width: 100%;
+  cursor: pointer;
+}
+
+.task-filters__select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.task-filters__select:hover {
+  border-color: #007bff;
+}
+T
+@media (max-width: 768px) {
+  .task-filters {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  
+  .task-filters__search {
+    width: 100%;
+    max-width: none;
+  }
+}

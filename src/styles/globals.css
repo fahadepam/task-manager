@@ -1,0 +1,29 @@
+:root {
+  /* Priority Colors */
+  --priority-high: #dc2626;
+  --priority-medium: #ca8a04;
+  --priority-low: #16a34a;
+
+  /* Status Colors */
+  --status-completed: #6b7280;
+
+    /* Background Colors */
+  --background: #f9fafb;
+
+  --primary: #3742fa;
+
+
+  /* Layout */
+  --max-width: 1200px;
+
+  /* Breakpoints (for reference in media queries) */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+}
+
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
